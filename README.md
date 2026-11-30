@@ -43,8 +43,8 @@ HTML5, CSS3, JavaScript, A-Frame 1.6.0, WebXR, dan ChatGPT eksternal. Koneksi in
 Prototipe ditujukan untuk mini project pengembangan media pembelajaran. Pengujian pada headset VR, perangkat AR, dan audio serta evaluasi efektivitas pembelajaran dengan mahasiswa masih diperlukan. Tidak ada klaim hasil peningkatan belajar yang telah dibuktikan secara empiris.
 
 ## Identitas pengembang
-- Nama: [Isi nama lengkap]
-- Institusi: [Isi perguruan tinggi]
+- Nama: Andi Indra Jaya, S.Stat., M.Stat.
+- Institusi: Institut Teknologi Bacharuddin Jusuf Habibie
 - Mata kuliah: Statistika
 - Tahun: 2026
 
