@@ -32,13 +32,6 @@ Konteks pasar tradisional Sulawesi Selatan digunakan sebagai bagian dari aktivit
 ## Teknologi
 HTML5, CSS3, JavaScript, A-Frame 1.6.0, WebXR, dan ChatGPT eksternal. Koneksi internet diperlukan untuk memuat pustaka A-Frame dari CDN dan mengakses layanan AI. Mode VR/AR imersif memerlukan browser dan perangkat yang mendukung WebXR serta konteks aman (HTTPS).
 
-## Publikasi di GitHub Pages
-1. Buat repositori publik bernama `STAT-VR`.
-2. Unggah `index.html` dan `README.md` langsung ke root repositori, lalu commit ke branch `main`.
-3. Buka Settings → Pages → Build and deployment → Source: Deploy from a branch.
-4. Pilih branch `main` dan folder `/ (root)`, kemudian Save.
-5. Gunakan tautan yang ditampilkan oleh GitHub Pages setelah deployment berhasil. Format umumnya `https://USERNAME.github.io/STAT-VR/`.
-
 ## Status dan batasan
 Prototipe ditujukan untuk mini project pengembangan media pembelajaran. Pengujian pada headset VR, perangkat AR, dan audio serta evaluasi efektivitas pembelajaran dengan mahasiswa masih diperlukan. Tidak ada klaim hasil peningkatan belajar yang telah dibuktikan secara empiris.
 
